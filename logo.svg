@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 96 96" role="img" aria-label="QTrail Explorer logo">
+  <rect x="4" y="4" width="88" height="88" fill="#b8e62e" stroke="#111" stroke-width="6"/>
+  <circle cx="42" cy="42" r="24" fill="none" stroke="#111" stroke-width="11"/>
+  <line x1="56" y1="56" x2="72" y2="72" stroke="#111" stroke-width="11" stroke-linecap="square"/>
+  <rect x="66" y="14" width="14" height="14" fill="#ff7eb6" stroke="#111" stroke-width="4"/>
+  <rect x="76" y="34" width="12" height="12" fill="#9b7bff" stroke="#111" stroke-width="4"/>
+  <rect x="14" y="70" width="12" height="12" fill="#ffd23e" stroke="#111" stroke-width="4"/>
+</svg>
