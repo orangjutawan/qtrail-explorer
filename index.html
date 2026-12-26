@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>QTrail Explorer — QMS Wallet Activity Tracker</title>
+<meta name="description" content="Follow the trail of wallet activity on QMS Testnet. Track wallets, blocks, and transactions with a 12-week activity map. EN/ID, UTC.">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="topbar">
+  <a class="brand" href="#/" aria-label="QTrail Explorer home">
+    <img class="brand-logo" src="assets/logo.svg" alt="" width="40" height="40">
+    <span class="brand-name">QTRAIL<em>EXPLORER</em></span>
+  </a>
+  <div class="topbar-right">
+    <span class="utc-clock" id="utcClock" title="UTC">--:--:-- UTC</span>
+    <div class="lang-toggle" role="group" aria-label="Language / Bahasa">
+      <button type="button" id="langId">ID</button>
+      <button type="button" id="langEn">EN</button>
+    </div>
+  </div>
+</header>
+
+<div class="ticker" aria-hidden="true"><div class="ticker-track" id="tickerTrack"></div></div>
+
+<main id="app" class="app" aria-live="polite"></main>
+
+<footer class="footer">
+  <img src="assets/logo.svg" alt="" width="28" height="28">
+  <div>
+    <strong>QTrail Explorer</strong>
+    <span id="footerTagline">Follow the trail of wallet activity on QMS Testnet</span>
+    <span class="footer-note" id="footerNote">Live data from QMSScan (Blockscout API). Not an official QMS explorer. Watchlist is stored only in your browser.</span>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status"></div>
+<script src="app.js"></script>
+</body>
+</html>
